@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Akaid 👋
 
-<!--
-**Akaid69/Akaid69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CS Student @ Saic Institute of Management & Technology (SIMT), Dhaka
+🔐 Aspiring SOC Analyst | Cybersecurity Enthusiast
+📍 Dhaka, Bangladesh
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I'm on a focused journey to become a SOC Analyst and 
+Cloud Security Engineer. I believe in hands-on learning 
+— every concept I study, I practice in my home lab 
+using Kali Linux and VirtualBox.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+![Linux](https://img.shields.io/badge/Linux-Kali-blue)
+![Wireshark](https://img.shields.io/badge/Wireshark-Network_Analysis-green)
+![Security](https://img.shields.io/badge/Cybersecurity-SOC-red)
+![Bash](https://img.shields.io/badge/Bash-Scripting-yellow)
+
+| Skill | Level |
+|---|---|
+| Linux Command Line | ⭐⭐⭐ Intermediate |
+| Log Analysis (grep, awk, cut) | ⭐⭐⭐ Intermediate |
+| Network Security (TCP/IP) | ⭐⭐ Learning |
+| Wireshark Packet Analysis | ⭐⭐ Learning |
+| Kali Linux | ⭐⭐ Learning |
+| SIEM (Splunk/ELK) | ⭐ Beginner |
+
+## 📚 Currently Learning
+- 🔹 CompTIA Security+ (SY0-701)
+- 🔹 TryHackMe — SOC Level 1 Path
+- 🔹 Cloud Security (AWS/Azure)
+
+## 🎯 Career Goal
