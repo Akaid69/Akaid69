@@ -31,3 +31,10 @@ using Kali Linux and VirtualBox.
 - 🔹 Cloud Security (AWS/Azure)
 
 ## 🎯 Career Goal
+\`\`\`
+SOC Analyst (Tier 1)
+       ↓
+Cloud Security Engineer
+       ↓
+CISO
+\`\`\`
